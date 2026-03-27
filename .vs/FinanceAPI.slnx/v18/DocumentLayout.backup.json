@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\financeapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:financeapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\services\\transactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\services\\transactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\interfacesservices\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\interfacesservices\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\interfacesservices\\itransactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\interfacesservices\\itransactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\interfacesservices\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\interfacesservices\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\dtos\\usersupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\dtos\\usersupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\infra\\repositories\\transactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:infra\\repositories\\transactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\infra\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:infra\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\domain\\interfacesrepositories\\itransactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:domain\\interfacesrepositories\\itransactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\dtos\\usersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\dtos\\usersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\modelviews\\usersmodelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\modelviews\\usersmodelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\domain\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:domain\\models\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\modelviews\\categoriesmodelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\modelviews\\categoriesmodelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\infra\\repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:infra\\repositories\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\domain\\interfacesrepositories\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:domain\\interfacesrepositories\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\domain\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:domain\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\application\\services\\criptopass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:application\\services\\criptopass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\webapi\\configs\\keyoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:webapi\\configs\\keyoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\domain\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:domain\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|c:\\users\\infoloja\\source\\repos\\financeapi\\infra\\datacontext\\connectioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23F9B01D-DF1A-C313-BE2C-7F2EE7FCA36B}|FinanceAPI.csproj|solutionrelative:infra\\datacontext\\connectioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\InterfacesServices\\ICategoriesService.cs",
+              "RelativeDocumentMoniker": "Application\\InterfacesServices\\ICategoriesService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\InterfacesServices\\ICategoriesService.cs",
+              "RelativeToolTip": "Application\\InterfacesServices\\ICategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:08:53.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:08:00.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\TransactionsController.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:07:28.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:05:48.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T22:20:17.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITransactionsService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\InterfacesServices\\ITransactionsService.cs",
+              "RelativeDocumentMoniker": "Application\\InterfacesServices\\ITransactionsService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\InterfacesServices\\ITransactionsService.cs",
+              "RelativeToolTip": "Application\\InterfacesServices\\ITransactionsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T00:23:21.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUsersService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\InterfacesServices\\IUsersService.cs",
+              "RelativeDocumentMoniker": "Application\\InterfacesServices\\IUsersService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\InterfacesServices\\IUsersService.cs",
+              "RelativeToolTip": "Application\\InterfacesServices\\IUsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:31:16.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FinanceAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\FinanceAPI.csproj",
+              "RelativeDocumentMoniker": "FinanceAPI.csproj",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\FinanceAPI.csproj",
+              "RelativeToolTip": "FinanceAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T10:31:40.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionsService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\TransactionsService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\TransactionsService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\TransactionsService.cs",
+              "RelativeToolTip": "Application\\Services\\TransactionsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:09:36.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\UsersService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\UsersService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\UsersService.cs",
+              "RelativeToolTip": "Application\\Services\\UsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:33:44.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\DTOs\\UsersUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\UsersUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\DTOs\\UsersUpdateDTO.cs",
+              "RelativeToolTip": "Application\\DTOs\\UsersUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T10:43:33.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\CategoriesService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CategoriesService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\CategoriesService.cs",
+              "RelativeToolTip": "Application\\Services\\CategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T23:21:57.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UsersDTO.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\DTOs\\UsersDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\UsersDTO.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\DTOs\\UsersDTO.cs",
+              "RelativeToolTip": "Application\\DTOs\\UsersDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:10:15.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsersModelView.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\ModelViews\\UsersModelView.cs",
+              "RelativeDocumentMoniker": "WebAPI\\ModelViews\\UsersModelView.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\ModelViews\\UsersModelView.cs",
+              "RelativeToolTip": "WebAPI\\ModelViews\\UsersModelView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:57:00.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\Repositories\\UsersRepository.cs",
+              "RelativeDocumentMoniker": "Infra\\Repositories\\UsersRepository.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\Repositories\\UsersRepository.cs",
+              "RelativeToolTip": "Infra\\Repositories\\UsersRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T10:35:17.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:49:18.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransactionsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\Repositories\\TransactionsRepository.cs",
+              "RelativeDocumentMoniker": "Infra\\Repositories\\TransactionsRepository.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\Repositories\\TransactionsRepository.cs",
+              "RelativeToolTip": "Infra\\Repositories\\TransactionsRepository.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAADgv2MAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:35:21.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Transactions.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\Models\\Transactions.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Transactions.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\Models\\Transactions.cs",
+              "RelativeToolTip": "Domain\\Models\\Transactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:47:38.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoriesModelView.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\ModelViews\\CategoriesModelView.cs",
+              "RelativeDocumentMoniker": "WebAPI\\ModelViews\\CategoriesModelView.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\ModelViews\\CategoriesModelView.cs",
+              "RelativeToolTip": "WebAPI\\ModelViews\\CategoriesModelView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:57:26.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\Models\\Categories.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Categories.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\Models\\Categories.cs",
+              "RelativeToolTip": "Domain\\Models\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:30:57.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoriesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\Repositories\\CategoriesRepository.cs",
+              "RelativeDocumentMoniker": "Infra\\Repositories\\CategoriesRepository.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\Repositories\\CategoriesRepository.cs",
+              "RelativeToolTip": "Infra\\Repositories\\CategoriesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:43:59.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\InterfacesRepositories\\IUsersRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\InterfacesRepositories\\IUsersRepository.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\InterfacesRepositories\\IUsersRepository.cs",
+              "RelativeToolTip": "Domain\\InterfacesRepositories\\IUsersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:50:28.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:57:48.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CriptoPass.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\CriptoPass.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CriptoPass.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Application\\Services\\CriptoPass.cs",
+              "RelativeToolTip": "Application\\Services\\CriptoPass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:19:00.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "KeyOptions.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Configs\\KeyOptions.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Configs\\KeyOptions.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\WebAPI\\Configs\\KeyOptions.cs",
+              "RelativeToolTip": "WebAPI\\Configs\\KeyOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:50:22.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\Models\\Users.cs",
+              "RelativeToolTip": "Domain\\Models\\Users.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:46:43.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConnectionContext.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\DataContext\\ConnectionContext.cs",
+              "RelativeDocumentMoniker": "Infra\\DataContext\\ConnectionContext.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Infra\\DataContext\\ConnectionContext.cs",
+              "RelativeToolTip": "Infra\\DataContext\\ConnectionContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:34:22.791Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "ddc743af-6ffd-476e-84e5-f56a55395c74",
+        "Display": 1,
+        "X": 186,
+        "Y": 74,
+        "Width": 1480,
+        "Height": 951,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITransactionsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\InterfacesRepositories\\ITransactionsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\InterfacesRepositories\\ITransactionsRepository.cs",
+              "ToolTip": "C:\\Users\\INFOLOJA\\source\\repos\\FinanceAPI\\Domain\\InterfacesRepositories\\ITransactionsRepository.cs",
+              "RelativeToolTip": "Domain\\InterfacesRepositories\\ITransactionsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:54:31.896Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
